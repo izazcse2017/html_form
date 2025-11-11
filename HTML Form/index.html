@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Contact Us</h1>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" required><br>
+
+      <label for="gender">Gender:</label>
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female<br>
+
+      <label for="interest">Interests:</label>
+      <input type="checkbox" value="Coding"> Coding
+      <input type="checkbox" value="Design"> Design
+      <input type="checkbox" value="Music"> Music<br>
+
+      <label for="country">Country:</label>
+      <select id="country">
+        <option>India</option>
+        <option>USA</option>
+        <option>UK</option>
+        <option>Canada</option>
+      </select>
+
+      <button type="submit">Submit</button>
+      <p id="msg"></p>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
